@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DoomCarz — Премиум автомобили</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="page-layout">
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header__inner">
+            <a href="index.html" class="header__logo">
+                <img src="assets/image/main/Logocar.png" alt="DoomCarz" class="header__logo-img">
+                <span class="header__logo-name">DoomCarz</span>
+            </a>
+            <button class="burger" id="burger" aria-label="Открыть меню">
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+            </button>
+            <nav class="nav" id="nav">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link active">Главная</a></li>
+                    <li><a href="news.html" class="nav__link">Новости</a></li>
+                    <li><a href="catalog.html" class="nav__link">Каталог</a></li>
+                    <li><a href="prices.html" class="nav__link">Цены</a></li>
+                    <li><a href="test-drive.html" class="nav__link">Тест-драйв</a></li>
+                    <li><a href="contacts.html" class="nav__link">Контакты</a></li>
+                    <li><a href="about.html" class="nav__link">О нас</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- MAIN -->
+    <main class="main-content">
+
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero__inner">
+                <h1 class="hero__title">Премиум автомобили<br>с <span>характером</span></h1>
+                <p class="hero__desc">Эксклюзивные модели ведущих мировых брендов. Персональный подход к каждому клиенту.</p>
+                <div class="hero__actions">
+                    <a href="catalog.html" class="btn btn--primary">В каталог</a>
+                    <a href="test-drive.html" class="btn btn--outline">Тест-драйв</a>
+                </div>
+            </div>
+            <canvas id="heroCanvas" class="hero__canvas"></canvas>
+            <div class="hero__datetime" id="datetime">Загрузка...</div>
+        </section>
+
+        <!-- СЛАЙДЕР -->
+        <section class="slider-section">
+            <div class="container">
+                <div style="margin-bottom:1.5rem;">
+                    <p class="section__subtitle">НОВИНКИ СЕЗОНА</p>
+                    <h2 class="section__title">Горячие поступления</h2>
+                </div>
+                <div class="slider" id="slider">
+                    <div class="slider__track" id="sliderTrack">
+                        <div class="slider__slide">
+                            <img src="assets/image/main/Aventador.png" alt="Lamborghini Aventador">
+                            <div class="slider__caption">
+                                <h3>Lamborghini Aventador LP 780-4</h3>
+                                <p>780 л.с. · V12 · 0–100 за 2.8 сек · от 38 000 000 ₽</p>
+                            </div>
+                        </div>
+                        <div class="slider__slide">
+                            <img src="assets/image/main/GT3.png" alt="Porsche GT3">
+                            <div class="slider__caption">
+                                <h3>Porsche 911 GT3</h3>
+                                <p>510 л.с. · PDK · 0–100 за 3.4 сек · от 21 500 000 ₽</p>
+                            </div>
+                        </div>
+                        <div class="slider__slide">
+                            <img src="assets/image/main/M8.png" alt="BMW M8">
+                            <div class="slider__caption">
+                                <h3>BMW M8 Gran Coupé Competition</h3>
+                                <p>625 л.с. · xDrive · 0–100 за 3.2 сек · от 15 600 000 ₽</p>
+                            </div>
+                        </div>
+                        <div class="slider__slide">
+                            <img src="assets/image/main/GR GT.png" alt="Toyota GR GT">
+                            <div class="slider__caption">
+                                <h3>Toyota GR GT — Уникальный экземпляр!</h3>
+                                <p>Единственный в России · Гоночное ДНК · Под заказ</p>
+                            </div>
+                        </div>
+                        <div class="slider__slide">
+                            <img src="assets/image/main/R8.png" alt="Audi R8">
+                            <div class="slider__caption">
+                                <h3>Audi R8 V10 Performance</h3>
+                                <p>620 л.с. · quattro · 0–100 за 3.1 сек · от 19 400 000 ₽</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="slider__btn slider__btn--prev" id="sliderPrev">&#8249;</button>
+                    <button class="slider__btn slider__btn--next" id="sliderNext">&#8250;</button>
+                    <div class="slider__dots" id="sliderDots"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ПОПУЛЯРНЫЕ МОДЕЛИ -->
+        <section class="section models">
+            <div class="container">
+                <p class="section__subtitle">ТОП ВЫБОРА</p>
+                <h2 class="section__title">Популярные модели</h2>
+                <div class="models__grid">
+                    <div class="model-card">
+                        <img src="assets/image/catalog/Aventador.png" alt="Lamborghini Huracan" class="model-card__img">
+                        <div class="model-card__body">
+                            <div class="model-card__name">Lamborghini Huracán</div>
+                            <div class="model-card__sub">EVO RWD · 2025</div>
+                            <div class="model-card__price">от 24 900 000 ₽</div>
+                        </div>
+                    </div>
+                    <div class="model-card">
+                        <img src="assets/image/catalog/GT3.png" alt="Porsche 911 GT3" class="model-card__img">
+                        <div class="model-card__body">
+                            <div class="model-card__name">Porsche 911 GT3</div>
+                            <div class="model-card__sub">Clubsport · 2025</div>
+                            <div class="model-card__price">от 21 500 000 ₽</div>
+                        </div>
+                    </div>
+                    <div class="model-card">
+                        <img src="assets/image/catalog/M8.png" alt="BMW M8" class="model-card__img">
+                        <div class="model-card__body">
+                            <div class="model-card__name">BMW M8 Gran Coupé</div>
+                            <div class="model-card__sub">Competition · 2024</div>
+                            <div class="model-card__price">от 15 600 000 ₽</div>
+                        </div>
+                    </div>
+                    <div class="model-card">
+                        <img src="assets/image/catalog/GR GT.png" alt="Toyota GR GT" class="model-card__img">
+                        <div class="model-card__body">
+                            <div class="model-card__name">Toyota GR GT</div>
+                            <div class="model-card__sub">Уникальный экземпляр · 2025</div>
+                            <div class="model-card__price">Под заказ</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ПОЧЕМУ МЫ -->
+        <section class="section why">
+            <div class="container">
+                <p class="section__subtitle">НАШИ ПРЕИМУЩЕСТВА</p>
+                <h2 class="section__title">Почему выбирают нас</h2>
+                <div class="why__grid">
+                    <div class="why-card">
+                        <div class="why-card__icon">🏆</div>
+                        <div class="why-card__title">15 лет опыта</div>
+                        <p class="why-card__text">С 2010 года мы помогаем клиентам находить автомобиль мечты. Более 5 000 успешных сделок и доверие ведущих мировых брендов.</p>
+                    </div>
+                    <div class="why-card">
+                        <div class="why-card__icon">🔧</div>
+                        <div class="why-card__title">Сервис премиум-класса</div>
+                        <p class="why-card__text">Собственный сертифицированный техцентр, оригинальные запчасти и гарантия на все виды работ. Мастера с международными сертификатами.</p>
+                    </div>
+                    <div class="why-card">
+                        <div class="why-card__icon">💎</div>
+                        <div class="why-card__title">Эксклюзивные предложения</div>
+                        <p class="why-card__text">Доступ к ограниченным тиражам и спецверсиям, недоступным в стандартных дилерских сетях. Trade-in по максимально выгодному курсу.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__inner">
+                <div class="footer__brand">
+                    <div class="footer__logo">
+                        <img src="assets/image/main/Logocar.png" alt="DoomCarz" class="header__logo-img footer__logo-img">
+                        <span class="footer__logo-name">DoomCarz</span>
+                    </div>
+                    <p class="footer__desc">Официальный дилер премиальных автомобилей в Москве. Работаем с 2010 года.</p>
+                </div>
+                <div>
+                    <div class="footer__col-title">Навигация</div>
+                    <div class="footer__links">
+                        <a href="index.html">Главная</a>
+                        <a href="catalog.html">Каталог</a>
+                        <a href="news.html">Новости</a>
+                        <a href="about.html">О компании</a>
+                    </div>
+                </div>
+                <div>
+                    <div class="footer__col-title">Услуги</div>
+                    <div class="footer__links">
+                        <a href="test-drive.html">Тест-драйв</a>
+                        <a href="prices.html">Цены</a>
+                        <a href="contacts.html">Контакты</a>
+                    </div>
+                </div>
+                <div>
+                    <div class="footer__col-title">Контакты</div>
+                    <div class="footer__links">
+                        <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+                        <a href="mailto:info@doomcarz.ru">info@doomcarz.ru</a>
+                        <span style="color:var(--text-muted);font-size:0.9rem;font-family:'Inter',sans-serif;">Пн–Вс: 9:00 – 21:00</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copy">© 2026 DoomCarz. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+<script src="js/main.js"></script>
+<script src="js/hero3d.js"></script>
+</body>
+</html>

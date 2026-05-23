@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новости — DoomCarz</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="page-layout">
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header__inner">
+            <a href="index.html" class="header__logo">
+                <img src="assets/image/main/Logocar.png" alt="DoomCarz" class="header__logo-img">
+                <span class="header__logo-name">DoomCarz</span>
+            </a>
+            <button class="burger" id="burger" aria-label="Открыть меню">
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+            </button>
+            <nav class="nav" id="nav">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link">Главная</a></li>
+                    <li><a href="news.html" class="nav__link active">Новости</a></li>
+                    <li><a href="catalog.html" class="nav__link">Каталог</a></li>
+                    <li><a href="prices.html" class="nav__link">Цены</a></li>
+                    <li><a href="test-drive.html" class="nav__link">Тест-драйв</a></li>
+                    <li><a href="contacts.html" class="nav__link">Контакты</a></li>
+                    <li><a href="about.html" class="nav__link">О нас</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- MAIN -->
+    <main class="main-content">
+        <div class="page-hero">
+            <div class="container">
+                <span class="page-hero__tag">Актуально</span>
+                <h1 class="page-hero__title">Новости</h1>
+                <p class="page-hero__sub">Следите за последними событиями в мире DoomCarz</p>
+            </div>
+        </div>
+
+        <section class="section">
+            <div class="container">
+                <div class="news-grid" id="newsGrid">
+                    <!-- Новости рендерятся через JS -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__inner">
+                <div class="footer__brand">
+                    <div class="footer__logo">
+                        <img src="assets/image/main/Logocar.png" alt="DoomCarz" class="header__logo-img footer__logo-img">
+                        <span class="footer__logo-name">DoomCarz</span>
+                    </div>
+                    <p class="footer__desc">Официальный дилер премиальных автомобилей в Москве. Работаем с 2010 года.</p>
+                </div>
+                <div>
+                    <div class="footer__col-title">Навигация</div>
+                    <div class="footer__links">
+                        <a href="index.html">Главная</a>
+                        <a href="catalog.html">Каталог</a>
+                        <a href="news.html">Новости</a>
+                        <a href="about.html">О компании</a>
+                    </div>
+                </div>
+                <div>
+                    <div class="footer__col-title">Услуги</div>
+                    <div class="footer__links">
+                        <a href="test-drive.html">Тест-драйв</a>
+                        <a href="prices.html">Цены</a>
+                        <a href="contacts.html">Контакты</a>
+                    </div>
+                </div>
+                <div>
+                    <div class="footer__col-title">Контакты</div>
+                    <div class="footer__links">
+                        <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+                        <a href="mailto:info@doomcarz.ru">info@doomcarz.ru</a>
+                        <span style="color:var(--text-muted);font-size:0.9rem;font-family:'Inter',sans-serif;">Пн–Вс: 9:00 – 21:00</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copy">© 2026 DoomCarz. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+</div>
+
+<!-- Модальное окно -->
+<div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="modal">
+        <button class="modal__close" id="modalClose">✕</button>
+        <div class="modal__body" id="modalBody">
+            <!-- Контент будет сгенерирован JS -->
+        </div>
+    </div>
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/news.js"></script>
+</body>
+</html>

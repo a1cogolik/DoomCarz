@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест-драйв — DoomCarz</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="page-layout">
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header__inner">
+            <a href="index.html" class="header__logo">
+                <img src="assets/image/main/Logocar.png" alt="DoomCarz" class="header__logo-img">
+                <span class="header__logo-name">DoomCarz</span>
+            </a>
+            <button class="burger" id="burger" aria-label="Открыть меню">
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+            </button>
+            <nav class="nav" id="nav">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link">Главная</a></li>
+                    <li><a href="news.html" class="nav__link">Новости</a></li>
+                    <li><a href="catalog.html" class="nav__link">Каталог</a></li>
+                    <li><a href="prices.html" class="nav__link">Цены</a></li>
+                    <li><a href="test-drive.html" class="nav__link active">Тест-драйв</a></li>
+                    <li><a href="contacts.html" class="nav__link">Контакты</a></li>
+                    <li><a href="about.html" class="nav__link">О нас</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- MAIN -->
+    <main class="main-content">
+        <div class="page-hero">
+            <div class="container">
+                <span class="page-hero__tag">Бесплатно · Без обязательств</span>
+                <h1 class="page-hero__title">Запись на тест-драйв</h1>
+                <p class="page-hero__sub">Почувствуйте автомобиль мечты за рулём — запишитесь онлайн</p>
+            </div>
+        </div>
+
+        <section class="section">
+            <div class="container">
+                <div class="test-drive-grid">
+
+                    <!-- ФОРМА -->
+                    <div class="form-section">
+                        <h2 class="form-section__title">Заявка</h2>
+                        <p class="form-section__sub">Все поля обязательны для заполнения</p>
+
+                        <form id="testDriveForm" novalidate>
+
+                            <div class="form-group">
+                                <label for="lastName">Фамилия</label>
+                                <input type="text" id="lastName" name="lastName" placeholder="Иванов">
+                                <span class="field-error" id="err-lastName">Введите фамилию</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="firstName">Имя</label>
+                                <input type="text" id="firstName" name="firstName" placeholder="Иван">
+                                <span class="field-error" id="err-firstName">Введите имя</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="middleName">Отчество</label>
+                                <input type="text" id="middleName" name="middleName" placeholder="Иванович">
+                                <span class="field-error" id="err-middleName">Введите отчество</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Телефон</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+7 (999) 000-00-00">
+                                <span class="field-error" id="err-phone">Введите корректный номер телефона</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" placeholder="ivan@example.com">
+                                <span class="field-error" id="err-email">Введите корректный email</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="birthdate">Дата рождения</label>
+                                <input type="date" id="birthdate" name="birthdate">
+                                <span class="field-error" id="err-birthdate">Укажите дату рождения</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="carBrand">Интересующая марка</label>
+                                <select id="carBrand" name="carBrand">
+                                    <option value="">— Выберите марку —</option>
+                                    <option value="Lamborghini">Lamborghini</option>
+                                    <option value="Porsche">Porsche</option>
+                                    <option value="BMW">BMW</option>
+                                    <option value="Toyota">Toyota</option>
+                                    <option value="Audi">Audi</option>
+                                    <option value="Другое">Другое</option>
+                                </select>
+                                <span class="field-error" id="err-carBrand">Выберите марку автомобиля</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="driveDate">Желаемая дата тест-драйва</label>
+                                <input type="date" id="driveDate" name="driveDate">
+                                <span class="field-error" id="err-driveDate">Укажите желаемую дату</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="driveTime">Желаемое время</label>
+                                <input type="time" id="driveTime" name="driveTime">
+                                <span class="field-error" id="err-driveTime">Укажите время</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Наличие водительского удостоверения</label>
+                                <div class="radio-group">
+                                    <label class="radio-label">
+                                        <input type="radio" name="license" value="Да"> Да
+                                    </label>
+                                    <label class="radio-label">
+                                        <input type="radio" name="license" value="Нет"> Нет
+                                    </label>
+                                </div>
+                                <span class="field-error" id="err-license">Укажите наличие водительского удостоверения</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="experience">Стаж вождения (лет)</label>
+                                <input type="number" id="experience" name="experience" min="0" max="50" placeholder="0">
+                                <span class="field-error" id="err-experience">Укажите стаж от 0 до 50 лет</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="wishes">Дополнительные пожелания</label>
+                                <textarea id="wishes" name="wishes" placeholder="Напишите любые пожелания или вопросы..."></textarea>
+                                <span class="field-error" id="err-wishes">Заполните поле</span>
+                            </div>
+
+                            <button type="submit" class="btn btn--primary" style="width:100%;justify-content:center;">
+                                Отправить заявку
+                            </button>
+
+                            <div class="form-success" id="formSuccess">
+                                ✅ Заявка принята! Мы свяжемся с вами в ближайшее время.
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- ТАБЛИЦА ЗАЯВОК -->
+                    <div class="table-section">
+                        <h2 class="table-section__title">История заявок</h2>
+                        <div id="noApps" class="no-apps">Пока нет заявок</div>
+                        <div class="table-wrap" id="tableWrap" style="display:none;">
+                            <table class="apps-table" id="appsTable">
+                                <thead>
+                                    <tr>
+                                        <th>№</th>
+                                        <th>Имя</th>
+                                        <th>Телефон</th>
+                                        <th>Марка</th>
+                                        <th>Дата заявки</th>
+                                        <th></th>
+                                    </tr>
+                                </thead>
+                                <tbody id="appsTableBody">
+                                </tbody>
+                            </table>
+                        </div>
+                        <div style="margin-top:1.5rem;" id="clearBtnWrap" style="display:none;">
+                            <button class="btn btn--danger" id="clearApps" style="width:100%;justify-content:center;">
+                                🗑 Очистить все заявки
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__inner">
+                <div class="footer__brand">
+                    <div class="footer__logo">
+                        <img src="assets/image/main/Logocar.png" alt="DoomCarz" class="header__logo-img footer__logo-img">
+                        <span class="footer__logo-name">DoomCarz</span>
+                    </div>
+                    <p class="footer__desc">Официальный дилер премиальных автомобилей в Москве. Работаем с 2010 года.</p>
+                </div>
+                <div>
+                    <div class="footer__col-title">Навигация</div>
+                    <div class="footer__links">
+                        <a href="index.html">Главная</a>
+                        <a href="catalog.html">Каталог</a>
+                        <a href="news.html">Новости</a>
+                        <a href="about.html">О компании</a>
+                    </div>
+                </div>
+                <div>
+                    <div class="footer__col-title">Услуги</div>
+                    <div class="footer__links">
+                        <a href="test-drive.html">Тест-драйв</a>
+                        <a href="prices.html">Цены</a>
+                        <a href="contacts.html">Контакты</a>
+                    </div>
+                </div>
+                <div>
+                    <div class="footer__col-title">Контакты</div>
+                    <div class="footer__links">
+                        <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+                        <a href="mailto:info@doomcarz.ru">info@doomcarz.ru</a>
+                        <span style="color:var(--text-muted);font-size:0.9rem;font-family:'Inter',sans-serif;">Пн–Вс: 9:00 – 21:00</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copy">© 2026 DoomCarz. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/test-drive.js"></script>
+</body>
+</html>
